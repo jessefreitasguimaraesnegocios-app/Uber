@@ -1,0 +1,6 @@
+{
+  "name": "RotaCerta — Assistente Uber e 99",
+  "description": "Assistente inteligente de sobreposição para motoristas da Uber e 99 calcularem lucro líquido por km, custos do carro e aceitação automática de corridas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
